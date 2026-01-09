@@ -1,0 +1,15 @@
+.FooterCont{
+    height: 300px;
+    width: 100%;
+    background-color:red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3%;
+
+}
+.footerBox{
+    height: 250px;
+    width: 30%; 
+    border: 2px solid white ;
+}
